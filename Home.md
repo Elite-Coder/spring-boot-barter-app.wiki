@@ -112,6 +112,33 @@ id, Item Id, Person Id, Quantity, Type, Created At
 
 4, 4, 3, 1, request, 2020-03-31 14:59:51.0
 
+# 4. Create a User
+
+Add a new user record in user_info able.
+
+### •URL: /addUser
+
+### •Method: POST
+
+### •URL Params: None
+
+### •Data Params: firstName, lastName, address, email, phone
+
+### •Success Response:
+             Code: 200
+          Content: Content-Type: application/json;charset=UTF-8
+   Content-Length: 15
+
+### •Error Response:
+	Code: HTTP/1.1 404 
+	Content-Type: application/json;charset=UTF-8
+	Transfer-Encoding: chunked
+	Date: Tue, 31 Mar 2020 21:15:21 GMT
+	
+	{"timestamp":"2020-03-31T21:15:21.111+0000","status":404,"error":"Not Found","message":"No message available","path":"/addUser"}
+	
+### •Sample Call:
+
 
 
 
