@@ -4,7 +4,7 @@ Welcome to the spring-boot-barter-app wiki!
 
 Returns all user records in user_info  table.
 
-### ## •URL: /printAllUsers
+### •URL: /printAllUsers
 
 ### ## •Method: GET
 
