@@ -1,6 +1,6 @@
 Welcome to the spring-boot-barter-app wiki!
 
-1.Print All Users
+# 1.Print All Users
 
 Returns all user records in user_info  table.
 
@@ -23,11 +23,14 @@ Returns all user records in user_info  table.
 
 •Sample Call:
 $ curl  http://localhost:8080/printAllUsers
+
 SELECT * from user_info:
+
 id, FirstName, LastName, Address, Phone, Email, Created At
+
 1, John, Doe, 123 Main St., 123456, johndoe@gmail.com, 2020-03-30 17:19:24.0
 
-2. Print All Items
+# 2. Print All Items
 
 Returns all item details available in item_info able.
 •URL: /printAllItems
@@ -50,15 +53,25 @@ Returns all item details available in item_info able.
 
 •Sample Call:
 $ curl  http://localhost:8080/printAllItems
+
 SELECT * from item_info:
+
 id, ItemName, Unit, Created At 
+
 1, banana, lb, 2020-03-30 20:45:30.0
+
 2, beans, lb, 2020-03-30 20:51:02.0
+
 3, rice, lb, 2020-03-30 20:57:39.0
+
 4, Face mask, count, 2020-03-30 20:58:02.0
+
 5, Sanitizing Wipes, count, 2020-03-30 20:58:14.0
+
 6, milk, gallon, 2020-03-30 20:58:31.0
+
 7, rope, meter, 2020-03-30 20:58:59.0
+
 8, flour, lb, 2020-03-31 14:33:24.0
 
 
