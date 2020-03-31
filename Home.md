@@ -195,7 +195,7 @@ Create a new offer or request record in offer_request_details table.
 
 ### •URL Params: None
 
-### •Data Params: 
+### •Data Params:itemID,personID,quantity,type
 
 ### •Success Response:
               Code: 200
