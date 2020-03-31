@@ -93,17 +93,25 @@ Returns all offer/request records in offer_request_details able.
 
 ### •Error Response:
 	Code: 404 NOT FOUND
-Content: {"timestamp":"","status":404,"error":"Not Found","message":"No message available","path":"/printAllOfferRequest"}
+     Content: {"timestamp":"","status":404,"error":"Not Found","message":"No message 
+              available","path":"/printAllOfferRequest"}
 
 ### •Sample Call:
 
 $ curl  http://localhost:8080/printAllOfferRequest
+
 SELECT * from offer_request_details:
+
 id, Item Id, Person Id, Quantity, Type, Created At 
+
 1, 1, 1, 1, offer, 2020-03-30 20:49:27.0
+
 2, 2, 1, 1, request, 2020-03-30 20:51:41.0
+
 3, 3, 3, 2, request, 2020-03-31 14:43:02.0
+
 4, 4, 3, 1, request, 2020-03-31 14:59:51.0
+
 
 
 
