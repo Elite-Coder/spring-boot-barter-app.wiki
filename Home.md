@@ -149,7 +149,42 @@ Content-Length: 15
 
 Date: Tue, 31 Mar 2020 21:12:36 GMT
 
-Rows updated: 
+# 5. Create an Item
+
+Add a new item into item_info able.
+
+### •URL: /addItem
+
+### •Method: POST
+
+### •URL Params: None
+
+### •Data Params:itemName,unit
+ 
+### •Success Response:
+              Code: 200
+            Content: Content-Type: application/json;charset=UTF-8
+             Content-Length: 15
+
+### •Error Response:
+	Code: HTTP/1.1 404 
+	Content-Type: application/json;charset=UTF-8
+	Transfer-Encoding: chunked
+	Date: Tue, 31 Mar 2020 21:35:16 GMT	
+	{"timestamp":"2020-03-31T21:35:16.041+0000","status":404,"error":"Not Found","message":"No message available","path":"/addItem"}
+
+### •Sample Call:
+
+$ curl -i -H "Accept: application/json" -H "Contication/json" -X POST --data "{\"itemName\": \"flour\", \"unit\": \"lb\"}" "http://localhost:8080/addItem"
+
+HTTP/1.1 200 
+
+Content-Type: application/json;charset=UTF-8
+
+Content-Length: 15
+
+Date: Tue, 31 Mar 2020 21:33:24 GMT
+
 
 
 
