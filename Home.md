@@ -185,6 +185,43 @@ Content-Length: 15
 
 Date: Tue, 31 Mar 2020 21:33:24 GMT
 
+# 6. Create an Offer or Request of an Item
+
+Create a new offer or request record in offer_request_details table.
+
+### •URL: /addOfferRequest
+
+### •Method: POST
+
+### •URL Params: None
+
+### •Data Params: 
+
+### •Success Response:
+              Code: 200
+            Content: Content-Type: application/json;charset=UTF-8
+             Content-Length: 15
+
+### •Error Response:
+	Code: HTTP/1.1 404 
+	Content-Type: application/json;charset=UTF-8
+	Transfer-Encoding: chunked
+	Date: Tue, 31 Mar 2020 21:35:16 GMT	
+	{"timestamp":"2020-03-31T21:35:16.041+0000","status":404,"error":"Not Found","message":"No message available","path":"/addOfferRequest"}
+
+### •Sample Call:
+
+$ curl -i -H "Accept: application/json" -H "Contication/json" -X POST --data "{\"itemID\": \"3\", \"personID\": \"3\", \"quantity\": \"2\",\"type\": \"request\"}" "http://localhost:8080/addOfferRequest"
+
+HTTP/1.1 200 
+
+Content-Type: application/json;charset=UTF-8
+
+Content-Length: 15
+
+Date: Tue, 31 Mar 2020 21:43:02 GMT
+
+
 
 
 
