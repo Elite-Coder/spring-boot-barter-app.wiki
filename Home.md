@@ -4,24 +4,24 @@ Welcome to the spring-boot-barter-app wiki!
 
 Returns all user records in user_info  table.
 
-•URL: /printAllUsers
+## •URL: /printAllUsers
 
-•Method: GET
+## •Method: GET
 
-•URL Params: None
+## •URL Params: None
 
-•Data Params: None
+## •Data Params: None
 
-•Success Response:
+## •Success Response:
 	Code: 200
      Content: SELECT * from user_info:
 	id, firstName, lastName, addr, phone, email, createdAt
 
-•Error Response:
+## •Error Response:
 	Code: 404 NOT FOUND
      Content: {"timestamp":"","status":404,"error":"Not Found","message":"No message available","path":"/ printAllUsers"}
 
-•Sample Call:
+## •Sample Call:
 $ curl  http://localhost:8080/printAllUsers
 
 SELECT * from user_info:
