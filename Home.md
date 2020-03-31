@@ -127,7 +127,7 @@ Add a new user record in user_info able.
 ### •Success Response:
              Code: 200
           Content: Content-Type: application/json;charset=UTF-8
-   Content-Length: 15
+           Content-Length: 15
 
 ### •Error Response:
 	Code: HTTP/1.1 404 
@@ -138,6 +138,18 @@ Add a new user record in user_info able.
 	{"timestamp":"2020-03-31T21:15:21.111+0000","status":404,"error":"Not Found","message":"No message available","path":"/addUser"}
 	
 ### •Sample Call:
+
+$ curl -i -H "Accept: application/json" -H "Content-Type:application/json" -X POST --data "{\"firstName\": \"Victor\", \"lastName\": \"Hugo\", \"address\": \"456 Allegra St.\",\"email\": \"hugos@gmail.com\",\"phone\": \"890-345-2345\"}" "http://localhost:8080/addUser"
+
+HTTP/1.1 200 
+
+Content-Type: application/json;charset=UTF-8
+
+Content-Length: 15
+
+Date: Tue, 31 Mar 2020 21:12:36 GMT
+
+Rows updated: 
 
 
 
