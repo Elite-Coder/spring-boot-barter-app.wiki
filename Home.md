@@ -1,6 +1,7 @@
 Welcome to the spring-boot-barter-app wiki!
 
 1.Print All Users
+
 Returns all user records in user_info  table.
 
 •URL: /printAllUsers
