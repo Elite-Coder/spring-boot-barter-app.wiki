@@ -221,6 +221,43 @@ Content-Length: 15
 
 Date: Tue, 31 Mar 2020 21:43:02 GMT
 
+# 7. Update Offer or Request Record
+
+Update a request or offer record with a new quantity.
+
+### •URL: /updateOfferRequest
+
+### •Method: POST
+
+### •URL Params: None
+
+### •Data Params:quantity,itemID,personID
+
+### •Success Response:
+              Code: 200
+            Content: Content-Type: application/json;charset=UTF-8
+             Content-Length: 15
+
+### •Error Response:
+	Code: HTTP/1.1 404 
+	Content-Type: application/json;charset=UTF-8
+	Transfer-Encoding: chunked
+	Date: Tue, 31 Mar 2020 21:35:16 GMT	
+	{"timestamp":"2020-03-31T21:35:16.041+0000","status":404,"error":"Not Found","message":"No message available","path":"/updateOfferRequest"}
+
+### •Sample Call:
+
+$ curl -i -H "Accept: application/json" -H "Content-Type:application/json" -X POST --data "{\"quantity\": \"1\",\"itemID\": \"1\",\"personID\": \"1\"}" "http://localhost:8080/updateOfferRequest"
+
+HTTP/1.1 200 
+
+Content-Type: application/json;charset=UTF-8
+
+Content-Length: 15
+
+Date: Tue, 31 Mar 2020 22:11:01 GMT
+
+
 
 
 
