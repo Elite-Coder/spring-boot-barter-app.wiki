@@ -2,14 +2,20 @@ Welcome to the spring-boot-barter-app wiki!
 
 1.Print All Users
 Returns all user records in user_info  table.
+
 •URL: /printAllUsers
+
 •Method: GET
+
 •URL Params: None
+
 •Data Params: None
+
 •Success Response:
 	Code: 200
      Content: SELECT * from user_info:
 	id, firstName, lastName, addr, phone, email, createdAt
+
 •Error Response:
 	Code: 404 NOT FOUND
      Content: {"timestamp":"","status":404,"error":"Not Found","message":"No message available","path":"/ printAllUsers"}
